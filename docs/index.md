@@ -15,7 +15,7 @@ engines: ["steampipe", "sqlite", "postgres", "export"]
 
 [Steampipe](https://steampipe.io) is an open-source zero-ETL engine to instantly query cloud APIs using SQL.
 
-Financial data is queried from multiple sources including [Yahoo Finance](https://finance.yahoo.com/), [US SEC Edgar](https://www.sec.gov/edgar.shtml) and the [IEX Cloud](https://iexcloud.io/documentation/)service.
+Financial data is queried from multiple sources including [Yahoo Finance](https://finance.yahoo.com/) and [US SEC Edgar](https://www.sec.gov/edgar.shtml) (IEX Cloud retired on August 31, 2024; for keyless CC BY 4.0 market reference datasets, see [TradingLookup](https://tradinglookup.com/data/)).
 
 For example:
 
